@@ -1,4 +1,4 @@
- import { useState, useEffect, useCallback } from "react";
+import { useState, useEffect, useCallback } from "react";
 
 // ════════════════════════════════════════════════════════════════
 // CONFIG — À remplir après création du compte EmailJS
@@ -207,7 +207,7 @@ function ClientView({ resas, setResas, blocked, goAdmin }) {
         <div style={{maxWidth:960,margin:"0 auto",padding:"36px 24px 32px",position:"relative"}}>
           <div style={{display:"flex",alignItems:"center",justifyContent:"space-between",marginBottom:36}}>
             <div style={{display:"flex",alignItems:"center",gap:12}}>
-              <div style={{width:44,height:44,background:"#F5A623",borderRadius:8,display:"flex",alignItems:"center",justifyContent:"center",fontSize:20}}>🏗</div>
+              <img src="/logo_ewpavage_sarl_transp.png" alt="EW-Pavage" style={{width:56,height:56,objectFit:"contain"}}/>
               <div>
                 <div style={{fontFamily:"'Syne',sans-serif",fontSize:17,fontWeight:800,color:"#F5A623",letterSpacing:2,textTransform:"uppercase"}}>Euclides & Wilson</div>
                 <div style={{fontSize:11,color:"#666",letterSpacing:1}}>PAVAGE SÀRL</div>
@@ -442,7 +442,7 @@ function AdminView({ resas, setResas, blocked, setBlocked, goBack, deepId }) {
 
   if (!auth) return (
     <div style={{minHeight:"100vh",background:"#0f0f0f",display:"flex",flexDirection:"column",alignItems:"center",justifyContent:"center",gap:18}}>
-      <div style={{fontFamily:"'Syne',sans-serif",fontSize:20,fontWeight:800,color:"#F5A623",letterSpacing:2}}>🔒 ADMIN EW-PAVAGE</div>
+      <img src="/logo_ewpavage_sarl_transp.png" alt="EW-Pavage" style={{width:80,height:80,objectFit:"contain",marginBottom:4}}/>
       {deepId && <div style={{fontSize:12,color:"#F5A623",background:"#F5A62322",border:"1px solid #F5A62344",borderRadius:8,padding:"6px 14px"}}>📋 Demande #{deepId} — Entrez votre PIN</div>}
       <div style={{background:"#1a1a1a",border:"1px solid #2e2e2e",borderRadius:14,padding:"28px 24px",width:270,textAlign:"center"}}>
         <div style={{fontSize:13,color:"#888",marginBottom:18}}>Code PIN Euclides</div>
@@ -469,7 +469,10 @@ function AdminView({ resas, setResas, blocked, setBlocked, goBack, deepId }) {
     <div style={{minHeight:"100vh",background:"#0f0f0f",color:"#f0ede8",fontFamily:"'DM Sans',sans-serif"}}>
       {/* Topbar */}
       <div style={{background:"#1a1a1a",borderBottom:"2px solid #F5A623",padding:"0 1.5rem",height:56,display:"flex",alignItems:"center",justifyContent:"space-between",position:"sticky",top:0,zIndex:100}}>
-        <div style={{fontFamily:"'Syne',sans-serif",fontSize:17,fontWeight:800,color:"#F5A623",letterSpacing:2}}>🏗 ADMIN EW-PAVAGE</div>
+        <div style={{display:"flex",alignItems:"center",gap:10}}>
+          <img src="/logo_ewpavage_sarl_transp.png" alt="logo" style={{width:36,height:36,objectFit:"contain"}}/>
+          <div style={{fontFamily:"'Syne',sans-serif",fontSize:17,fontWeight:800,color:"#F5A623",letterSpacing:2}}>ADMIN EW-PAVAGE</div>
+        </div>
         <div style={{display:"flex",gap:6,alignItems:"center"}}>
           {[["resas","📋 Demandes"],["planning","📅 Planning"]].map(([t,lb])=>(
             <button key={t} onClick={()=>setTab(t)} style={{padding:"6px 13px",borderRadius:6,border:"none",cursor:"pointer",fontFamily:"'DM Sans',sans-serif",fontWeight:600,fontSize:13,background:tab===t?"#F5A623":"transparent",color:tab===t?"#000":"#888",position:"relative"}}>
