@@ -1,4 +1,4 @@
-import { useState, useEffect, useCallback } from "react";
+ import { useState, useEffect, useCallback } from "react";
 
 // ════════════════════════════════════════════════════════════════
 // CONFIG — À remplir après création du compte EmailJS
